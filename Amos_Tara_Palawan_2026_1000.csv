@@ -1,0 +1,1001 @@
+Record_ID,Date,Department,Channel,Client_Type,Category,Service_Name,Lead_Facilitator,Clients_Served,Unit_Value_PHP,Subsidy_Pct,Total_Impact_Value
+AT-10001,2026-01-01,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10002,2026-01-01,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.05,3562.50
+AT-10003,2026-01-01,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,34,50.00,0.05,1615.00
+AT-10004,2026-01-02,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.05,2422.50
+AT-10005,2026-01-02,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10006,2026-01-02,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,54,50.00,0.00,2700.00
+AT-10007,2026-01-03,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.00,2100.00
+AT-10008,2026-01-03,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10009,2026-01-04,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.00,2000.00
+AT-10010,2026-01-04,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,49,75.00,0.15,3123.75
+AT-10011,2026-01-04,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,32,100.00,0.10,2880.00
+AT-10012,2026-01-04,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10013,2026-01-06,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.00,2250.00
+AT-10014,2026-01-06,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.00,2500.00
+AT-10015,2026-01-06,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.05,760.00
+AT-10016,2026-01-07,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10017,2026-01-08,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10018,2026-01-10,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.05,3800.00
+AT-10019,2026-01-10,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,56,50.00,0.10,2520.00
+AT-10020,2026-01-11,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.15,2125.00
+AT-10021,2026-01-12,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.05,3420.00
+AT-10022,2026-01-12,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,16,150.00,0.00,2400.00
+AT-10023,2026-01-12,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.00,3750.00
+AT-10024,2026-01-12,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,17,75.00,0.05,1211.25
+AT-10025,2026-01-12,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10026,2026-01-12,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.00,4000.00
+AT-10027,2026-01-14,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10028,2026-01-15,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10029,2026-01-15,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10030,2026-01-15,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,29,75.00,0.15,1848.75
+AT-10031,2026-01-16,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.15,1530.00
+AT-10032,2026-01-16,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.15,1360.00
+AT-10033,2026-01-17,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10034,2026-01-18,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10035,2026-01-18,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.00,2000.00
+AT-10036,2026-01-19,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.05,2736.00
+AT-10037,2026-01-19,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10038,2026-01-19,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10039,2026-01-19,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,15,75.00,0.00,1125.00
+AT-10040,2026-01-20,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.00,3250.00
+AT-10041,2026-01-20,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10042,2026-01-22,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,29,75.00,0.00,2175.00
+AT-10043,2026-01-22,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10044,2026-01-22,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10045,2026-01-23,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.10,2700.00
+AT-10046,2026-01-23,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.10,1620.00
+AT-10047,2026-01-23,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10048,2026-01-24,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.00,3000.00
+AT-10049,2026-01-25,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.00,1500.00
+AT-10050,2026-01-26,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10051,2026-01-26,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.15,4250.00
+AT-10052,2026-01-26,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.10,3375.00
+AT-10053,2026-01-27,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.05,1710.00
+AT-10054,2026-01-27,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.15,2550.00
+AT-10055,2026-01-28,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10056,2026-01-28,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.00,3000.00
+AT-10057,2026-01-28,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,38,75.00,0.00,2850.00
+AT-10058,2026-01-28,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,39,75.00,0.00,2925.00
+AT-10059,2026-01-29,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.15,1020.00
+AT-10060,2026-01-29,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.10,540.00
+AT-10061,2026-01-29,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10062,2026-01-29,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.15,1020.00
+AT-10063,2026-01-29,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10064,2026-01-30,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,22,100.00,0.00,2200.00
+AT-10065,2026-01-30,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10066,2026-01-31,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.00,1500.00
+AT-10067,2026-01-31,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10068,2026-02-01,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.15,3060.00
+AT-10069,2026-02-01,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10070,2026-02-01,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,35,100.00,0.15,2975.00
+AT-10071,2026-02-02,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,34,100.00,0.00,3400.00
+AT-10072,2026-02-02,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10073,2026-02-02,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10074,2026-02-02,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,9,250.00,0.15,1912.50
+AT-10075,2026-02-02,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.15,1020.00
+AT-10076,2026-02-03,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.10,3240.00
+AT-10077,2026-02-04,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,33,100.00,0.00,3300.00
+AT-10078,2026-02-04,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.15,3060.00
+AT-10079,2026-02-05,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.00,3480.00
+AT-10080,2026-02-05,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10081,2026-02-06,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10082,2026-02-06,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.05,3562.50
+AT-10083,2026-02-06,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.15,2167.50
+AT-10084,2026-02-06,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10085,2026-02-08,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10086,2026-02-09,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.15,3187.50
+AT-10087,2026-02-09,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.10,1530.00
+AT-10088,2026-02-09,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10089,2026-02-10,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,30,100.00,0.05,2850.00
+AT-10090,2026-02-10,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10091,2026-02-10,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,20,100.00,0.05,1900.00
+AT-10092,2026-02-10,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10093,2026-02-11,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10094,2026-02-11,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.05,3087.50
+AT-10095,2026-02-11,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,26,120.00,0.00,3120.00
+AT-10096,2026-02-12,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.00,3500.00
+AT-10097,2026-02-12,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.15,1700.00
+AT-10098,2026-02-12,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.05,2850.00
+AT-10099,2026-02-12,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.15,1530.00
+AT-10100,2026-02-13,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10101,2026-02-13,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10102,2026-02-13,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10103,2026-02-13,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.05,3420.00
+AT-10104,2026-02-13,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.15,1020.00
+AT-10105,2026-02-14,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10106,2026-02-14,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,42,75.00,0.00,3150.00
+AT-10107,2026-02-14,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.00,2850.00
+AT-10108,2026-02-14,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10109,2026-02-15,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.05,760.00
+AT-10110,2026-02-15,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10111,2026-02-15,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.00,600.00
+AT-10112,2026-02-15,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10113,2026-02-16,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,26,50.00,0.00,1300.00
+AT-10114,2026-02-17,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,32,100.00,0.00,3200.00
+AT-10115,2026-02-17,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,40,100.00,0.05,3800.00
+AT-10116,2026-02-17,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10117,2026-02-17,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.15,2856.00
+AT-10118,2026-02-17,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,23,75.00,0.15,1466.25
+AT-10119,2026-02-17,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,42,75.00,0.00,3150.00
+AT-10120,2026-02-17,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.10,1620.00
+AT-10121,2026-02-18,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.00,1680.00
+AT-10122,2026-02-18,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10123,2026-02-19,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.10,2925.00
+AT-10124,2026-02-20,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10125,2026-02-20,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.00,2625.00
+AT-10126,2026-02-20,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,33,50.00,0.05,1567.50
+AT-10127,2026-02-20,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,30,100.00,0.10,2700.00
+AT-10128,2026-02-21,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10129,2026-02-21,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.15,2337.50
+AT-10130,2026-02-21,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.00,1500.00
+AT-10131,2026-02-21,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,43,50.00,0.00,2150.00
+AT-10132,2026-02-22,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10133,2026-02-22,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10134,2026-02-22,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10135,2026-02-22,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,51,50.00,0.05,2422.50
+AT-10136,2026-02-23,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,18,120.00,0.00,2160.00
+AT-10137,2026-02-24,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10138,2026-02-24,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.15,2448.00
+AT-10139,2026-02-24,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,23,150.00,0.10,3105.00
+AT-10140,2026-02-24,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10141,2026-02-24,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.00,3300.00
+AT-10142,2026-02-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.00,2800.00
+AT-10143,2026-02-25,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,37,50.00,0.00,1850.00
+AT-10144,2026-02-25,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,49,50.00,0.00,2450.00
+AT-10145,2026-02-25,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.00,3600.00
+AT-10146,2026-02-25,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.10,360.00
+AT-10147,2026-02-25,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,20,150.00,0.10,2700.00
+AT-10148,2026-02-25,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10149,2026-02-26,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,40,50.00,0.00,2000.00
+AT-10150,2026-02-26,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,23,100.00,0.15,1955.00
+AT-10151,2026-02-27,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10152,2026-02-27,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10153,2026-02-27,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,21,150.00,0.00,3150.00
+AT-10154,2026-02-27,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10155,2026-02-27,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.00,2625.00
+AT-10156,2026-02-28,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.00,3700.00
+AT-10157,2026-03-01,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.00,3000.00
+AT-10158,2026-03-01,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.00,2500.00
+AT-10159,2026-03-01,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.00,3750.00
+AT-10160,2026-03-02,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10161,2026-03-02,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.05,3562.50
+AT-10162,2026-03-02,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,16,150.00,0.10,2160.00
+AT-10163,2026-03-03,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.10,1125.00
+AT-10164,2026-03-03,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10165,2026-03-03,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,20,150.00,0.00,3000.00
+AT-10166,2026-03-04,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.15,2295.00
+AT-10167,2026-03-04,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.15,850.00
+AT-10168,2026-03-05,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,35,100.00,0.00,3500.00
+AT-10169,2026-03-06,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10170,2026-03-06,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10171,2026-03-06,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.10,1350.00
+AT-10172,2026-03-06,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,55,50.00,0.15,2337.50
+AT-10173,2026-03-07,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10174,2026-03-07,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.05,1520.00
+AT-10175,2026-03-07,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.05,1425.00
+AT-10176,2026-03-07,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10177,2026-03-07,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10178,2026-03-08,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.00,1680.00
+AT-10179,2026-03-09,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.15,4250.00
+AT-10180,2026-03-09,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10181,2026-03-09,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.05,3135.00
+AT-10182,2026-03-09,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,24,50.00,0.00,1200.00
+AT-10183,2026-03-09,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10184,2026-03-10,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10185,2026-03-10,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10186,2026-03-10,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10187,2026-03-10,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10188,2026-03-11,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10189,2026-03-11,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,17,100.00,0.00,1700.00
+AT-10190,2026-03-11,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,21,100.00,0.00,2100.00
+AT-10191,2026-03-12,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10192,2026-03-12,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10193,2026-03-13,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.00,3750.00
+AT-10194,2026-03-13,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10195,2026-03-13,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10196,2026-03-14,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.00,1800.00
+AT-10197,2026-03-15,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10198,2026-03-15,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,36,75.00,0.10,2430.00
+AT-10199,2026-03-16,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.15,2125.00
+AT-10200,2026-03-16,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10201,2026-03-16,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,23,100.00,0.05,2185.00
+AT-10202,2026-03-17,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.05,1900.00
+AT-10203,2026-03-17,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10204,2026-03-17,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,16,75.00,0.05,1140.00
+AT-10205,2026-03-17,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,23,150.00,0.00,3450.00
+AT-10206,2026-03-18,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.10,1728.00
+AT-10207,2026-03-18,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.00,3360.00
+AT-10208,2026-03-19,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.00,2500.00
+AT-10209,2026-03-20,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10210,2026-03-21,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.15,4080.00
+AT-10211,2026-03-21,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10212,2026-03-22,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.00,2100.00
+AT-10213,2026-03-22,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10214,2026-03-22,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.15,1700.00
+AT-10215,2026-03-22,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.05,1900.00
+AT-10216,2026-03-22,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10217,2026-03-22,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10218,2026-03-22,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10219,2026-03-24,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.00,2100.00
+AT-10220,2026-03-24,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10221,2026-03-25,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,43,75.00,0.00,3225.00
+AT-10222,2026-03-25,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.10,900.00
+AT-10223,2026-03-26,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.00,3700.00
+AT-10224,2026-03-27,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.15,510.00
+AT-10225,2026-03-27,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,24,50.00,0.00,1200.00
+AT-10226,2026-03-27,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,23,50.00,0.00,1150.00
+AT-10227,2026-03-27,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10228,2026-03-28,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.05,4750.00
+AT-10229,2026-03-28,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10230,2026-03-28,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10231,2026-03-29,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.05,3325.00
+AT-10232,2026-03-29,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10233,2026-03-30,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,38,100.00,0.10,3420.00
+AT-10234,2026-03-30,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,10,150.00,0.15,1275.00
+AT-10235,2026-03-30,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.05,4750.00
+AT-10236,2026-03-31,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.05,2850.00
+AT-10237,2026-03-31,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.00,2250.00
+AT-10238,2026-04-01,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,25,50.00,0.00,1250.00
+AT-10239,2026-04-01,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.00,2550.00
+AT-10240,2026-04-02,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10241,2026-04-02,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10242,2026-04-03,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.05,2612.50
+AT-10243,2026-04-03,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.10,1620.00
+AT-10244,2026-04-03,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.05,1900.00
+AT-10245,2026-04-03,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10246,2026-04-03,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.00,2500.00
+AT-10247,2026-04-04,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10248,2026-04-04,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10249,2026-04-04,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10250,2026-04-04,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10251,2026-04-05,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.05,855.00
+AT-10252,2026-04-06,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,23,120.00,0.10,2484.00
+AT-10253,2026-04-07,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,25,120.00,0.00,3000.00
+AT-10254,2026-04-07,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,44,50.00,0.05,2090.00
+AT-10255,2026-04-07,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.00,1680.00
+AT-10256,2026-04-08,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.10,1800.00
+AT-10257,2026-04-08,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10258,2026-04-08,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10259,2026-04-08,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10260,2026-04-09,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10261,2026-04-09,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,57,50.00,0.15,2422.50
+AT-10262,2026-04-09,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10263,2026-04-09,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,18,120.00,0.05,2052.00
+AT-10264,2026-04-09,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.15,1700.00
+AT-10265,2026-04-09,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.15,2337.50
+AT-10266,2026-04-09,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.15,4250.00
+AT-10267,2026-04-10,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10268,2026-04-10,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10269,2026-04-10,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.15,722.50
+AT-10270,2026-04-12,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,25,120.00,0.00,3000.00
+AT-10271,2026-04-12,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.00,3480.00
+AT-10272,2026-04-12,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,26,50.00,0.00,1300.00
+AT-10273,2026-04-13,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,19,120.00,0.00,2280.00
+AT-10274,2026-04-13,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.10,900.00
+AT-10275,2026-04-13,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.15,1020.00
+AT-10276,2026-04-14,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.00,2750.00
+AT-10277,2026-04-14,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,39,100.00,0.15,3315.00
+AT-10278,2026-04-14,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.05,4275.00
+AT-10279,2026-04-14,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,18,120.00,0.15,1836.00
+AT-10280,2026-04-15,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10281,2026-04-15,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.15,1275.00
+AT-10282,2026-04-15,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.15,1530.00
+AT-10283,2026-04-15,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.05,1662.50
+AT-10284,2026-04-15,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.00,300.00
+AT-10285,2026-04-15,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.15,2856.00
+AT-10286,2026-04-16,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,23,120.00,0.00,2760.00
+AT-10287,2026-04-16,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10288,2026-04-16,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,29,100.00,0.00,2900.00
+AT-10289,2026-04-16,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.05,2137.50
+AT-10290,2026-04-16,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.10,1800.00
+AT-10291,2026-04-17,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,20,100.00,0.15,1700.00
+AT-10292,2026-04-18,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.05,3325.00
+AT-10293,2026-04-18,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,9,250.00,0.00,2250.00
+AT-10294,2026-04-18,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.05,2280.00
+AT-10295,2026-04-18,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10296,2026-04-18,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,35,100.00,0.10,3150.00
+AT-10297,2026-04-20,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.00,1800.00
+AT-10298,2026-04-22,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.00,2880.00
+AT-10299,2026-04-22,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10300,2026-04-22,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.00,1500.00
+AT-10301,2026-04-22,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,16,75.00,0.00,1200.00
+AT-10302,2026-04-23,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10303,2026-04-23,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.15,765.00
+AT-10304,2026-04-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.10,3240.00
+AT-10305,2026-04-24,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.10,3375.00
+AT-10306,2026-04-25,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.05,1900.00
+AT-10307,2026-04-25,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10308,2026-04-26,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10309,2026-04-26,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10310,2026-04-27,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,42,50.00,0.00,2100.00
+AT-10311,2026-04-27,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,27,50.00,0.10,1215.00
+AT-10312,2026-04-27,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.10,2700.00
+AT-10313,2026-04-28,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.15,1700.00
+AT-10314,2026-04-28,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.05,285.00
+AT-10315,2026-04-28,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.00,3250.00
+AT-10316,2026-04-30,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10317,2026-04-30,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.00,3360.00
+AT-10318,2026-04-30,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.00,1800.00
+AT-10319,2026-05-01,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.05,1710.00
+AT-10320,2026-05-02,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10321,2026-05-02,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,31,75.00,0.00,2325.00
+AT-10322,2026-05-02,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.05,2280.00
+AT-10323,2026-05-02,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,55,50.00,0.00,2750.00
+AT-10324,2026-05-02,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10325,2026-05-02,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.05,807.50
+AT-10326,2026-05-03,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.10,3600.00
+AT-10327,2026-05-03,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10328,2026-05-04,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,44,75.00,0.00,3300.00
+AT-10329,2026-05-04,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10330,2026-05-04,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10331,2026-05-06,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,37,50.00,0.00,1850.00
+AT-10332,2026-05-06,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.00,1800.00
+AT-10333,2026-05-07,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.05,3306.00
+AT-10334,2026-05-08,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.05,2137.50
+AT-10335,2026-05-08,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10336,2026-05-09,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,13,150.00,0.00,1950.00
+AT-10337,2026-05-09,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10338,2026-05-09,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10339,2026-05-09,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10340,2026-05-10,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.10,900.00
+AT-10341,2026-05-11,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.00,2880.00
+AT-10342,2026-05-11,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.00,2000.00
+AT-10343,2026-05-12,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10344,2026-05-12,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.15,1912.50
+AT-10345,2026-05-13,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.00,1800.00
+AT-10346,2026-05-13,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10347,2026-05-13,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10348,2026-05-14,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,21,120.00,0.15,2142.00
+AT-10349,2026-05-15,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10350,2026-05-15,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10351,2026-05-15,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,13,150.00,0.00,1950.00
+AT-10352,2026-05-16,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.15,2422.50
+AT-10353,2026-05-16,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.05,1520.00
+AT-10354,2026-05-16,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.10,270.00
+AT-10355,2026-05-17,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.15,2958.00
+AT-10356,2026-05-17,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10357,2026-05-17,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10358,2026-05-17,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10359,2026-05-18,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,20,150.00,0.00,3000.00
+AT-10360,2026-05-18,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10361,2026-05-19,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.05,807.50
+AT-10362,2026-05-20,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.10,2362.50
+AT-10363,2026-05-21,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.00,2100.00
+AT-10364,2026-05-21,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,10,120.00,0.10,1080.00
+AT-10365,2026-05-21,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10366,2026-05-21,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.15,1020.00
+AT-10367,2026-05-21,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10368,2026-05-21,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10369,2026-05-21,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,27,120.00,0.10,2916.00
+AT-10370,2026-05-22,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.00,2800.00
+AT-10371,2026-05-22,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.15,4250.00
+AT-10372,2026-05-22,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10373,2026-05-22,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10374,2026-05-22,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,13,150.00,0.15,1657.50
+AT-10375,2026-05-22,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.15,3187.50
+AT-10376,2026-05-22,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.15,1700.00
+AT-10377,2026-05-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,50,75.00,0.00,3750.00
+AT-10378,2026-05-24,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,31,100.00,0.05,2945.00
+AT-10379,2026-05-24,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10380,2026-05-24,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10381,2026-05-24,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.15,2125.00
+AT-10382,2026-05-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.10,2700.00
+AT-10383,2026-05-24,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10384,2026-05-25,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.05,1140.00
+AT-10385,2026-05-25,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10386,2026-05-26,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,18,75.00,0.00,1350.00
+AT-10387,2026-05-26,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.15,2422.50
+AT-10388,2026-05-27,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10389,2026-05-27,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,34,100.00,0.00,3400.00
+AT-10390,2026-05-28,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10391,2026-05-29,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.15,2125.00
+AT-10392,2026-05-30,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.15,340.00
+AT-10393,2026-05-30,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.15,510.00
+AT-10394,2026-05-30,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.05,1425.00
+AT-10395,2026-05-30,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.05,3800.00
+AT-10396,2026-05-30,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10397,2026-05-31,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10398,2026-05-31,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,50,75.00,0.00,3750.00
+AT-10399,2026-05-31,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.15,722.50
+AT-10400,2026-05-31,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,25,75.00,0.15,1593.75
+AT-10401,2026-06-01,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.10,3150.00
+AT-10402,2026-06-01,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.15,1700.00
+AT-10403,2026-06-02,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,22,100.00,0.00,2200.00
+AT-10404,2026-06-03,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,21,75.00,0.00,1575.00
+AT-10405,2026-06-03,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10406,2026-06-03,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,31,75.00,0.10,2092.50
+AT-10407,2026-06-04,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10408,2026-06-04,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10409,2026-06-04,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,47,50.00,0.10,2115.00
+AT-10410,2026-06-04,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,29,100.00,0.00,2900.00
+AT-10411,2026-06-04,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.15,1275.00
+AT-10412,2026-06-04,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10413,2026-06-05,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.05,4275.00
+AT-10414,2026-06-05,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10415,2026-06-06,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.15,722.50
+AT-10416,2026-06-06,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.00,2400.00
+AT-10417,2026-06-07,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,18,75.00,0.00,1350.00
+AT-10418,2026-06-07,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10419,2026-06-07,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10420,2026-06-07,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.15,2167.50
+AT-10421,2026-06-07,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.00,1800.00
+AT-10422,2026-06-07,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.00,2850.00
+AT-10423,2026-06-07,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.00,300.00
+AT-10424,2026-06-08,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,19,100.00,0.00,1900.00
+AT-10425,2026-06-09,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10426,2026-06-09,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,35,50.00,0.00,1750.00
+AT-10427,2026-06-09,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.15,1445.00
+AT-10428,2026-06-10,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,15,100.00,0.00,1500.00
+AT-10429,2026-06-10,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,22,50.00,0.15,935.00
+AT-10430,2026-06-10,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.15,1020.00
+AT-10431,2026-06-10,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.10,2430.00
+AT-10432,2026-06-10,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.15,1360.00
+AT-10433,2026-06-10,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,52,50.00,0.10,2340.00
+AT-10434,2026-06-11,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,28,75.00,0.15,1785.00
+AT-10435,2026-06-11,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10436,2026-06-11,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,31,50.00,0.10,1395.00
+AT-10437,2026-06-11,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10438,2026-06-11,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10439,2026-06-13,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10440,2026-06-13,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.00,3750.00
+AT-10441,2026-06-14,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10442,2026-06-14,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.05,1425.00
+AT-10443,2026-06-14,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,29,75.00,0.00,2175.00
+AT-10444,2026-06-14,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10445,2026-06-15,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10446,2026-06-15,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,17,75.00,0.00,1275.00
+AT-10447,2026-06-18,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,49,50.00,0.00,2450.00
+AT-10448,2026-06-19,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10449,2026-06-19,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.10,2250.00
+AT-10450,2026-06-20,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.05,3562.50
+AT-10451,2026-06-21,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,24,50.00,0.00,1200.00
+AT-10452,2026-06-21,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.05,2850.00
+AT-10453,2026-06-22,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,50,50.00,0.00,2500.00
+AT-10454,2026-06-23,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,26,120.00,0.10,2808.00
+AT-10455,2026-06-23,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.15,3400.00
+AT-10456,2026-06-23,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,43,50.00,0.05,2042.50
+AT-10457,2026-06-23,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.15,3825.00
+AT-10458,2026-06-24,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,31,100.00,0.15,2635.00
+AT-10459,2026-06-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,41,75.00,0.00,3075.00
+AT-10460,2026-06-24,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.05,570.00
+AT-10461,2026-06-24,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.00,3300.00
+AT-10462,2026-06-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,19,75.00,0.00,1425.00
+AT-10463,2026-06-25,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10464,2026-06-25,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.15,2975.00
+AT-10465,2026-06-25,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.05,1900.00
+AT-10466,2026-06-25,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,22,50.00,0.00,1100.00
+AT-10467,2026-06-26,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10468,2026-06-26,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.05,2375.00
+AT-10469,2026-06-27,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,35,100.00,0.00,3500.00
+AT-10470,2026-06-27,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.00,3600.00
+AT-10471,2026-06-27,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10472,2026-06-28,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10473,2026-06-28,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.15,1020.00
+AT-10474,2026-06-29,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.00,3000.00
+AT-10475,2026-06-29,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.15,1275.00
+AT-10476,2026-06-29,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10477,2026-06-30,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10478,2026-06-30,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,31,50.00,0.15,1317.50
+AT-10479,2026-06-30,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10480,2026-07-01,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10481,2026-07-01,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,41,75.00,0.00,3075.00
+AT-10482,2026-07-04,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.15,1020.00
+AT-10483,2026-07-04,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10484,2026-07-04,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,20,50.00,0.00,1000.00
+AT-10485,2026-07-05,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.15,3400.00
+AT-10486,2026-07-05,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,12,120.00,0.00,1440.00
+AT-10487,2026-07-05,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,43,50.00,0.10,1935.00
+AT-10488,2026-07-06,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10489,2026-07-07,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10490,2026-07-07,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.05,1900.00
+AT-10491,2026-07-08,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.10,1485.00
+AT-10492,2026-07-08,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,49,50.00,0.00,2450.00
+AT-10493,2026-07-08,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.05,3135.00
+AT-10494,2026-07-08,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.00,1500.00
+AT-10495,2026-07-09,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.10,2025.00
+AT-10496,2026-07-09,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.00,2880.00
+AT-10497,2026-07-09,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10498,2026-07-09,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.05,2375.00
+AT-10499,2026-07-10,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10500,2026-07-11,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10501,2026-07-11,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.10,1350.00
+AT-10502,2026-07-12,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.05,1596.00
+AT-10503,2026-07-13,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,57,50.00,0.00,2850.00
+AT-10504,2026-07-13,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,48,75.00,0.10,3240.00
+AT-10505,2026-07-14,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10506,2026-07-14,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.15,1360.00
+AT-10507,2026-07-14,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10508,2026-07-14,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10509,2026-07-14,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,20,75.00,0.05,1425.00
+AT-10510,2026-07-15,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.10,1530.00
+AT-10511,2026-07-15,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.10,1620.00
+AT-10512,2026-07-15,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10513,2026-07-15,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10514,2026-07-15,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10515,2026-07-16,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10516,2026-07-16,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,33,75.00,0.15,2103.75
+AT-10517,2026-07-16,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.15,2975.00
+AT-10518,2026-07-16,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,40,75.00,0.00,3000.00
+AT-10519,2026-07-16,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.00,2400.00
+AT-10520,2026-07-17,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.10,1080.00
+AT-10521,2026-07-18,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,38,100.00,0.00,3800.00
+AT-10522,2026-07-18,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,21,75.00,0.15,1338.75
+AT-10523,2026-07-18,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,24,100.00,0.05,2280.00
+AT-10524,2026-07-18,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.15,2380.00
+AT-10525,2026-07-18,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10526,2026-07-18,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10527,2026-07-19,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,30,100.00,0.10,2700.00
+AT-10528,2026-07-19,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10529,2026-07-20,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10530,2026-07-21,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10531,2026-07-21,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,40,75.00,0.00,3000.00
+AT-10532,2026-07-22,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.00,300.00
+AT-10533,2026-07-22,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.05,1520.00
+AT-10534,2026-07-22,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.00,600.00
+AT-10535,2026-07-23,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.00,1800.00
+AT-10536,2026-07-23,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.05,475.00
+AT-10537,2026-07-23,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.05,3420.00
+AT-10538,2026-07-23,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.05,4750.00
+AT-10539,2026-07-24,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10540,2026-07-24,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.00,1500.00
+AT-10541,2026-07-24,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10542,2026-07-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,46,75.00,0.05,3277.50
+AT-10543,2026-07-25,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,25,75.00,0.10,1687.50
+AT-10544,2026-07-25,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,19,100.00,0.10,1710.00
+AT-10545,2026-07-25,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10546,2026-07-25,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.00,2700.00
+AT-10547,2026-07-26,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10548,2026-07-27,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.05,950.00
+AT-10549,2026-07-27,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.15,2422.50
+AT-10550,2026-07-27,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,22,120.00,0.15,2244.00
+AT-10551,2026-07-28,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,29,100.00,0.00,2900.00
+AT-10552,2026-07-28,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,23,120.00,0.05,2622.00
+AT-10553,2026-07-28,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,25,100.00,0.00,2500.00
+AT-10554,2026-07-29,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.15,1360.00
+AT-10555,2026-07-30,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.10,3375.00
+AT-10556,2026-07-30,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.15,2958.00
+AT-10557,2026-07-30,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10558,2026-07-30,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10559,2026-07-31,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10560,2026-07-31,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,50,50.00,0.10,2250.00
+AT-10561,2026-07-31,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10562,2026-07-31,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,29,100.00,0.00,2900.00
+AT-10563,2026-07-31,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.00,2550.00
+AT-10564,2026-07-31,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.05,3420.00
+AT-10565,2026-07-31,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.05,3192.00
+AT-10566,2026-07-31,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.10,3150.00
+AT-10567,2026-08-01,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.00,300.00
+AT-10568,2026-08-01,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,16,100.00,0.00,1600.00
+AT-10569,2026-08-01,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.05,807.50
+AT-10570,2026-08-02,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.15,2167.50
+AT-10571,2026-08-02,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.10,1440.00
+AT-10572,2026-08-02,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,48,75.00,0.05,3420.00
+AT-10573,2026-08-03,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.10,3240.00
+AT-10574,2026-08-03,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,25,100.00,0.15,2125.00
+AT-10575,2026-08-04,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.05,285.00
+AT-10576,2026-08-04,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,15,100.00,0.00,1500.00
+AT-10577,2026-08-05,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10578,2026-08-05,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,49,50.00,0.00,2450.00
+AT-10579,2026-08-06,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10580,2026-08-06,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10581,2026-08-06,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10582,2026-08-06,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,21,100.00,0.00,2100.00
+AT-10583,2026-08-06,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,47,50.00,0.10,2115.00
+AT-10584,2026-08-06,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.00,3300.00
+AT-10585,2026-08-07,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.15,2550.00
+AT-10586,2026-08-07,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.10,1350.00
+AT-10587,2026-08-07,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.10,2250.00
+AT-10588,2026-08-08,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.00,2500.00
+AT-10589,2026-08-08,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.10,900.00
+AT-10590,2026-08-09,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10591,2026-08-09,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10592,2026-08-09,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.00,2500.00
+AT-10593,2026-08-10,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,27,100.00,0.05,2565.00
+AT-10594,2026-08-10,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.15,1530.00
+AT-10595,2026-08-10,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10596,2026-08-10,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.05,1596.00
+AT-10597,2026-08-10,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,33,100.00,0.05,3135.00
+AT-10598,2026-08-10,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,12,120.00,0.00,1440.00
+AT-10599,2026-08-11,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10600,2026-08-11,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.15,2167.50
+AT-10601,2026-08-11,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.05,1824.00
+AT-10602,2026-08-11,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10603,2026-08-12,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.10,1080.00
+AT-10604,2026-08-12,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.05,1425.00
+AT-10605,2026-08-12,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10606,2026-08-12,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,26,75.00,0.05,1852.50
+AT-10607,2026-08-13,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,45,50.00,0.00,2250.00
+AT-10608,2026-08-13,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.05,285.00
+AT-10609,2026-08-13,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,44,50.00,0.05,2090.00
+AT-10610,2026-08-13,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,15,120.00,0.00,1800.00
+AT-10611,2026-08-13,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.05,2850.00
+AT-10612,2026-08-13,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.00,4000.00
+AT-10613,2026-08-13,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10614,2026-08-14,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10615,2026-08-14,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,39,50.00,0.00,1950.00
+AT-10616,2026-08-14,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10617,2026-08-14,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.10,2700.00
+AT-10618,2026-08-14,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,38,75.00,0.10,2565.00
+AT-10619,2026-08-15,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10620,2026-08-15,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,42,75.00,0.00,3150.00
+AT-10621,2026-08-15,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,26,120.00,0.15,2652.00
+AT-10622,2026-08-16,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.00,3700.00
+AT-10623,2026-08-16,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.10,1800.00
+AT-10624,2026-08-16,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10625,2026-08-16,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.10,2250.00
+AT-10626,2026-08-16,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10627,2026-08-16,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.10,3375.00
+AT-10628,2026-08-16,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,11,120.00,0.05,1254.00
+AT-10629,2026-08-17,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.10,540.00
+AT-10630,2026-08-18,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,40,100.00,0.00,4000.00
+AT-10631,2026-08-18,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,24,75.00,0.10,1620.00
+AT-10632,2026-08-19,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.05,1900.00
+AT-10633,2026-08-19,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10634,2026-08-19,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,10,250.00,0.00,2500.00
+AT-10635,2026-08-19,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,33,100.00,0.10,2970.00
+AT-10636,2026-08-19,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.00,2700.00
+AT-10637,2026-08-19,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,33,50.00,0.05,1567.50
+AT-10638,2026-08-20,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10639,2026-08-20,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,16,75.00,0.10,1080.00
+AT-10640,2026-08-20,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10641,2026-08-21,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.10,4050.00
+AT-10642,2026-08-21,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.00,2800.00
+AT-10643,2026-08-21,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10644,2026-08-21,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.15,3060.00
+AT-10645,2026-08-22,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.10,3600.00
+AT-10646,2026-08-22,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,27,100.00,0.00,2700.00
+AT-10647,2026-08-22,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,15,150.00,0.15,1912.50
+AT-10648,2026-08-23,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.00,3750.00
+AT-10649,2026-08-23,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.05,3800.00
+AT-10650,2026-08-23,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10651,2026-08-24,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,6,250.00,0.05,1425.00
+AT-10652,2026-08-25,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.05,3562.50
+AT-10653,2026-08-25,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10654,2026-08-25,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,43,75.00,0.00,3225.00
+AT-10655,2026-08-26,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,19,120.00,0.15,1938.00
+AT-10656,2026-08-27,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10657,2026-08-28,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.05,3420.00
+AT-10658,2026-08-28,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10659,2026-08-28,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.00,1000.00
+AT-10660,2026-08-29,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.05,1520.00
+AT-10661,2026-08-30,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.05,4275.00
+AT-10662,2026-08-30,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,38,75.00,0.00,2850.00
+AT-10663,2026-08-31,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.05,2707.50
+AT-10664,2026-08-31,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,16,100.00,0.00,1600.00
+AT-10665,2026-09-01,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,21,120.00,0.00,2520.00
+AT-10666,2026-09-01,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.05,1140.00
+AT-10667,2026-09-01,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,30,75.00,0.00,2250.00
+AT-10668,2026-09-01,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10669,2026-09-01,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,25,120.00,0.00,3000.00
+AT-10670,2026-09-01,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.10,1080.00
+AT-10671,2026-09-01,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10672,2026-09-02,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.15,425.00
+AT-10673,2026-09-02,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.15,340.00
+AT-10674,2026-09-02,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.00,1500.00
+AT-10675,2026-09-02,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10676,2026-09-03,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,17,150.00,0.00,2550.00
+AT-10677,2026-09-03,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.00,2100.00
+AT-10678,2026-09-04,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.10,540.00
+AT-10679,2026-09-04,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10680,2026-09-04,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10681,2026-09-05,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,9,250.00,0.00,2250.00
+AT-10682,2026-09-06,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10683,2026-09-06,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.10,2520.00
+AT-10684,2026-09-07,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10685,2026-09-07,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10686,2026-09-07,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.05,950.00
+AT-10687,2026-09-07,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,20,100.00,0.00,2000.00
+AT-10688,2026-09-07,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.00,3000.00
+AT-10689,2026-09-08,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,25,50.00,0.05,1187.50
+AT-10690,2026-09-08,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,19,150.00,0.00,2850.00
+AT-10691,2026-09-09,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.10,450.00
+AT-10692,2026-09-09,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.00,3000.00
+AT-10693,2026-09-09,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,17,75.00,0.05,1211.25
+AT-10694,2026-09-09,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.10,1512.00
+AT-10695,2026-09-10,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Coastal Community Health Mission,Ana Reyes,19,100.00,0.05,1805.00
+AT-10696,2026-09-10,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10697,2026-09-10,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,52,50.00,0.00,2600.00
+AT-10698,2026-09-10,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10699,2026-09-11,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.05,1425.00
+AT-10700,2026-09-11,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10701,2026-09-11,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,17,75.00,0.10,1147.50
+AT-10702,2026-09-11,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,28,100.00,0.00,2800.00
+AT-10703,2026-09-12,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.10,2160.00
+AT-10704,2026-09-12,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.10,1080.00
+AT-10705,2026-09-12,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.00,2750.00
+AT-10706,2026-09-13,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10707,2026-09-13,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,30,75.00,0.15,1912.50
+AT-10708,2026-09-14,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10709,2026-09-15,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10710,2026-09-15,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10711,2026-09-15,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.15,255.00
+AT-10712,2026-09-16,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10713,2026-09-16,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.00,2625.00
+AT-10714,2026-09-16,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,13,120.00,0.15,1326.00
+AT-10715,2026-09-16,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,18,75.00,0.00,1350.00
+AT-10716,2026-09-17,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.10,1620.00
+AT-10717,2026-09-18,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.10,1080.00
+AT-10718,2026-09-18,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,25,75.00,0.15,1593.75
+AT-10719,2026-09-18,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.00,4000.00
+AT-10720,2026-09-18,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.15,2805.00
+AT-10721,2026-09-18,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10722,2026-09-19,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,17,150.00,0.15,2167.50
+AT-10723,2026-09-20,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,28,75.00,0.00,2100.00
+AT-10724,2026-09-20,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.00,3600.00
+AT-10725,2026-09-21,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.10,2362.50
+AT-10726,2026-09-21,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,28,75.00,0.15,1785.00
+AT-10727,2026-09-21,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10728,2026-09-21,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,25,50.00,0.05,1187.50
+AT-10729,2026-09-22,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.15,2805.00
+AT-10730,2026-09-22,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.10,4320.00
+AT-10731,2026-09-23,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,2,300.00,0.00,600.00
+AT-10732,2026-09-23,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,36,100.00,0.00,3600.00
+AT-10733,2026-09-24,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,48,50.00,0.00,2400.00
+AT-10734,2026-09-24,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10735,2026-09-24,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.00,300.00
+AT-10736,2026-09-24,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10737,2026-09-25,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.05,1140.00
+AT-10738,2026-09-25,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.05,2850.00
+AT-10739,2026-09-25,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10740,2026-09-25,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10741,2026-09-26,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10742,2026-09-29,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.10,360.00
+AT-10743,2026-09-29,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.00,3000.00
+AT-10744,2026-09-29,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.00,2500.00
+AT-10745,2026-09-29,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,40,50.00,0.10,1800.00
+AT-10746,2026-09-29,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,9,250.00,0.00,2250.00
+AT-10747,2026-09-30,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,16,75.00,0.10,1080.00
+AT-10748,2026-09-30,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,50,75.00,0.15,3187.50
+AT-10749,2026-09-30,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.05,2280.00
+AT-10750,2026-09-30,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,41,50.00,0.15,1742.50
+AT-10751,2026-09-30,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,41,75.00,0.05,2921.25
+AT-10752,2026-09-30,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.00,2700.00
+AT-10753,2026-09-30,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10754,2026-10-01,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10755,2026-10-01,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.05,807.50
+AT-10756,2026-10-01,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,10,120.00,0.15,1020.00
+AT-10757,2026-10-01,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.05,950.00
+AT-10758,2026-10-02,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.10,3024.00
+AT-10759,2026-10-02,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,6,250.00,0.00,1500.00
+AT-10760,2026-10-02,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,45,50.00,0.15,1912.50
+AT-10761,2026-10-02,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,41,50.00,0.00,2050.00
+AT-10762,2026-10-03,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10763,2026-10-03,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,40,50.00,0.00,2000.00
+AT-10764,2026-10-03,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,26,120.00,0.00,3120.00
+AT-10765,2026-10-03,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,14,150.00,0.15,1785.00
+AT-10766,2026-10-03,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,17,120.00,0.00,2040.00
+AT-10767,2026-10-04,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10768,2026-10-05,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.10,4050.00
+AT-10769,2026-10-05,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,31,100.00,0.05,2945.00
+AT-10770,2026-10-05,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.05,1615.00
+AT-10771,2026-10-06,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10772,2026-10-06,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,37,75.00,0.00,2775.00
+AT-10773,2026-10-07,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,17,120.00,0.10,1836.00
+AT-10774,2026-10-07,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,17,100.00,0.15,1445.00
+AT-10775,2026-10-07,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.05,3087.50
+AT-10776,2026-10-08,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,35,100.00,0.15,2975.00
+AT-10777,2026-10-08,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,8,250.00,0.15,1700.00
+AT-10778,2026-10-09,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10779,2026-10-09,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,16,150.00,0.15,2040.00
+AT-10780,2026-10-09,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10781,2026-10-10,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.05,950.00
+AT-10782,2026-10-10,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10783,2026-10-11,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,29,75.00,0.05,2066.25
+AT-10784,2026-10-11,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,50,50.00,0.15,2125.00
+AT-10785,2026-10-12,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,45,75.00,0.00,3375.00
+AT-10786,2026-10-12,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,18,75.00,0.10,1215.00
+AT-10787,2026-10-12,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,6,250.00,0.00,1500.00
+AT-10788,2026-10-13,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10789,2026-10-13,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.10,1080.00
+AT-10790,2026-10-13,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.15,3145.00
+AT-10791,2026-10-13,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10792,2026-10-13,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.15,1445.00
+AT-10793,2026-10-13,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10794,2026-10-14,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10795,2026-10-14,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,28,50.00,0.15,1190.00
+AT-10796,2026-10-14,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.00,2700.00
+AT-10797,2026-10-14,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.05,1140.00
+AT-10798,2026-10-15,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10799,2026-10-15,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10800,2026-10-15,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.10,2970.00
+AT-10801,2026-10-15,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.05,3515.00
+AT-10802,2026-10-16,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,26,50.00,0.00,1300.00
+AT-10803,2026-10-17,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.00,3000.00
+AT-10804,2026-10-17,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.15,1402.50
+AT-10805,2026-10-17,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,23,120.00,0.00,2760.00
+AT-10806,2026-10-18,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.10,2295.00
+AT-10807,2026-10-18,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,49,75.00,0.10,3307.50
+AT-10808,2026-10-18,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.10,720.00
+AT-10809,2026-10-19,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,4,500.00,0.00,2000.00
+AT-10810,2026-10-19,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10811,2026-10-19,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.05,3800.00
+AT-10812,2026-10-19,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.15,3187.50
+AT-10813,2026-10-20,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,42,75.00,0.00,3150.00
+AT-10814,2026-10-20,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,21,50.00,0.05,997.50
+AT-10815,2026-10-20,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,26,100.00,0.00,2600.00
+AT-10816,2026-10-21,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,33,50.00,0.05,1567.50
+AT-10817,2026-10-21,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10818,2026-10-21,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,47,50.00,0.00,2350.00
+AT-10819,2026-10-21,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.00,3250.00
+AT-10820,2026-10-21,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10821,2026-10-22,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10822,2026-10-22,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,6,500.00,0.05,2850.00
+AT-10823,2026-10-23,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.05,2422.50
+AT-10824,2026-10-23,PrEP & Linkage,Online Booking,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10825,2026-10-24,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.00,3300.00
+AT-10826,2026-10-24,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10827,2026-10-25,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.10,3150.00
+AT-10828,2026-10-26,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10829,2026-10-26,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.15,2231.25
+AT-10830,2026-10-27,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.00,1800.00
+AT-10831,2026-10-28,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10832,2026-10-28,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10833,2026-10-28,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,6,300.00,0.00,1800.00
+AT-10834,2026-10-28,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.05,380.00
+AT-10835,2026-10-29,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,28,120.00,0.05,3192.00
+AT-10836,2026-10-29,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.05,1900.00
+AT-10837,2026-10-29,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.10,810.00
+AT-10838,2026-10-30,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.15,3400.00
+AT-10839,2026-10-30,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,20,100.00,0.15,1700.00
+AT-10840,2026-11-01,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.05,3325.00
+AT-10841,2026-11-02,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10842,2026-11-02,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,18,150.00,0.10,2430.00
+AT-10843,2026-11-02,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10844,2026-11-02,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.10,360.00
+AT-10845,2026-11-04,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,46,50.00,0.15,1955.00
+AT-10846,2026-11-04,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,4,300.00,0.00,1200.00
+AT-10847,2026-11-04,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10848,2026-11-04,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.10,4500.00
+AT-10849,2026-11-05,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.05,1140.00
+AT-10850,2026-11-06,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,27,120.00,0.00,3240.00
+AT-10851,2026-11-06,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,18,120.00,0.00,2160.00
+AT-10852,2026-11-06,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.15,2762.50
+AT-10853,2026-11-07,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.05,1425.00
+AT-10854,2026-11-07,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,15,250.00,0.10,3375.00
+AT-10855,2026-11-07,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.15,2040.00
+AT-10856,2026-11-07,Youth & Advocacy,In-Person,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,12,250.00,0.05,2850.00
+AT-10857,2026-11-07,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.15,3400.00
+AT-10858,2026-11-08,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10859,2026-11-08,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,48,50.00,0.05,2280.00
+AT-10860,2026-11-08,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,3,500.00,0.15,1275.00
+AT-10861,2026-11-08,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,41,75.00,0.05,2921.25
+AT-10862,2026-11-09,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,10,120.00,0.05,1140.00
+AT-10863,2026-11-09,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10864,2026-11-09,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,29,120.00,0.10,3132.00
+AT-10865,2026-11-10,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.05,1900.00
+AT-10866,2026-11-10,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.10,1350.00
+AT-10867,2026-11-11,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,5,250.00,0.00,1250.00
+AT-10868,2026-11-11,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,24,120.00,0.15,2448.00
+AT-10869,2026-11-12,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10870,2026-11-12,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,25,75.00,0.00,1875.00
+AT-10871,2026-11-12,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,27,120.00,0.00,3240.00
+AT-10872,2026-11-12,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,11,120.00,0.00,1320.00
+AT-10873,2026-11-13,Sexual Health,Online Booking,First-Time,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,5,500.00,0.15,2125.00
+AT-10874,2026-11-13,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.15,1700.00
+AT-10875,2026-11-13,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,23,50.00,0.15,977.50
+AT-10876,2026-11-14,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.10,1080.00
+AT-10877,2026-11-14,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.05,855.00
+AT-10878,2026-11-16,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,21,120.00,0.00,2520.00
+AT-10879,2026-11-16,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10880,2026-11-17,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10881,2026-11-17,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,37,100.00,0.00,3700.00
+AT-10882,2026-11-18,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,20,150.00,0.15,2550.00
+AT-10883,2026-11-19,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10884,2026-11-19,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,6,250.00,0.00,1500.00
+AT-10885,2026-11-20,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,24,150.00,0.00,3600.00
+AT-10886,2026-11-21,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.05,1425.00
+AT-10887,2026-11-21,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,20,50.00,0.00,1000.00
+AT-10888,2026-11-21,Sexual Health,Online Booking,Student Advocate,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.00,4000.00
+AT-10889,2026-11-22,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,5,300.00,0.00,1500.00
+AT-10890,2026-11-22,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,20,100.00,0.05,1900.00
+AT-10891,2026-11-22,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,25,50.00,0.05,1187.50
+AT-10892,2026-11-22,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,19,100.00,0.00,1900.00
+AT-10893,2026-11-23,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,35,75.00,0.15,2231.25
+AT-10894,2026-11-24,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10895,2026-11-24,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10896,2026-11-25,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,23,75.00,0.15,1466.25
+AT-10897,2026-11-25,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,29,100.00,0.10,2610.00
+AT-10898,2026-11-27,PrEP & Linkage,Walk-In,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,2,1200.00,0.00,2400.00
+AT-10899,2026-11-27,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,16,120.00,0.00,1920.00
+AT-10900,2026-11-27,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.10,4320.00
+AT-10901,2026-11-27,Sexual Health,Walk-In,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,7,500.00,0.00,3500.00
+AT-10902,2026-11-28,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10903,2026-11-28,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,1,400.00,0.00,400.00
+AT-10904,2026-11-28,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,30,120.00,0.00,3600.00
+AT-10905,2026-11-28,PrEP & Linkage,Partner Referral,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.15,2167.50
+AT-10906,2026-11-29,Youth & Advocacy,In-Person,Key Population,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,25,150.00,0.10,3375.00
+AT-10907,2026-11-29,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.10,1530.00
+AT-10908,2026-11-30,Youth & Advocacy,Online Booking,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.05,1567.50
+AT-10909,2026-11-30,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,23,120.00,0.00,2760.00
+AT-10910,2026-11-30,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Peer Educator Training,Maria Cruz,9,250.00,0.00,2250.00
+AT-10911,2026-12-02,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,16,100.00,0.15,1360.00
+AT-10912,2026-12-02,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.05,2422.50
+AT-10913,2026-12-02,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.00,2400.00
+AT-10914,2026-12-02,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.15,1445.00
+AT-10915,2026-12-03,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,22,150.00,0.00,3300.00
+AT-10916,2026-12-03,Sexual Health,Walk-In,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.00,2000.00
+AT-10917,2026-12-04,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10918,2026-12-04,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10919,2026-12-04,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Coastal Community Health Mission,Ana Reyes,25,100.00,0.00,2500.00
+AT-10920,2026-12-04,PrEP & Linkage,Walk-In,Returning,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.15,765.00
+AT-10921,2026-12-05,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,20,75.00,0.05,1425.00
+AT-10922,2026-12-05,PrEP & Linkage,Walk-In,Returning,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.05,3420.00
+AT-10923,2026-12-05,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10924,2026-12-05,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.00,900.00
+AT-10925,2026-12-05,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.15,255.00
+AT-10926,2026-12-06,Youth & Advocacy,Online Booking,Returning,Educational Workshops,Peer Educator Training,Maria Cruz,14,250.00,0.15,2975.00
+AT-10927,2026-12-07,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.00,1500.00
+AT-10928,2026-12-07,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10929,2026-12-08,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10930,2026-12-08,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,10,120.00,0.00,1200.00
+AT-10931,2026-12-08,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10932,2026-12-09,Sexual Health,Online Booking,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,9,500.00,0.00,4500.00
+AT-10933,2026-12-10,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,33,100.00,0.00,3300.00
+AT-10934,2026-12-10,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.15,1360.00
+AT-10935,2026-12-10,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Coastal Community Health Mission,Ana Reyes,19,100.00,0.00,1900.00
+AT-10936,2026-12-10,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,10,120.00,0.00,1200.00
+AT-10937,2026-12-10,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,26,75.00,0.00,1950.00
+AT-10938,2026-12-13,Community Outreach,Mobile Outreach,Key Population,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,34,75.00,0.15,2167.50
+AT-10939,2026-12-13,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.00,850.00
+AT-10940,2026-12-13,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10941,2026-12-13,PrEP & Linkage,Partner Referral,First-Time,PrEP & Care,ART Treatment Linkage Session,Mark Flores,1,1200.00,0.00,1200.00
+AT-10942,2026-12-13,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,31,75.00,0.10,2092.50
+AT-10943,2026-12-14,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.00,1680.00
+AT-10944,2026-12-14,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.00,4000.00
+AT-10945,2026-12-14,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.15,680.00
+AT-10946,2026-12-14,PrEP & Linkage,Walk-In,Key Population,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,3,300.00,0.05,855.00
+AT-10947,2026-12-15,Youth & Advocacy,In-Person,Returning,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,10,150.00,0.05,1425.00
+AT-10948,2026-12-15,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10949,2026-12-16,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10950,2026-12-17,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,30,100.00,0.10,2700.00
+AT-10951,2026-12-17,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,31,75.00,0.00,2325.00
+AT-10952,2026-12-17,Youth & Advocacy,In-Person,Returning,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.00,2400.00
+AT-10953,2026-12-17,Sexual Health,Partner Referral,Key Population,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10954,2026-12-18,PrEP & Linkage,Partner Referral,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,3,850.00,0.10,2295.00
+AT-10955,2026-12-19,Youth & Advocacy,Online Booking,Student Advocate,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,12,120.00,0.10,1296.00
+AT-10956,2026-12-19,Sexual Health,Partner Referral,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10957,2026-12-20,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,11,150.00,0.00,1650.00
+AT-10958,2026-12-20,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,5,400.00,0.10,1800.00
+AT-10959,2026-12-20,PrEP & Linkage,Online Booking,Student Advocate,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.00,1700.00
+AT-10960,2026-12-20,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,7,250.00,0.00,1750.00
+AT-10961,2026-12-20,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,19,120.00,0.05,2166.00
+AT-10962,2026-12-21,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,17,120.00,0.05,1938.00
+AT-10963,2026-12-21,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,39,50.00,0.00,1950.00
+AT-10964,2026-12-21,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,60,50.00,0.15,2550.00
+AT-10965,2026-12-21,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,21,120.00,0.05,2394.00
+AT-10966,2026-12-21,PrEP & Linkage,Online Booking,Key Population,PrEP & Care,PrEP Initiation Consultation,Mark Flores,1,850.00,0.05,807.50
+AT-10967,2026-12-21,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,12,150.00,0.00,1800.00
+AT-10968,2026-12-21,Youth & Advocacy,In-Person,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.10,2160.00
+AT-10969,2026-12-22,Sexual Health,Partner Referral,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,3,400.00,0.00,1200.00
+AT-10970,2026-12-22,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,Peer Educator Training,Maria Cruz,11,250.00,0.00,2750.00
+AT-10971,2026-12-22,Community Outreach,Mobile Outreach,First-Time,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,43,75.00,0.00,3225.00
+AT-10972,2026-12-23,Community Outreach,Mobile Outreach,Student Advocate,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,17,75.00,0.00,1275.00
+AT-10973,2026-12-23,PrEP & Linkage,Online Booking,First-Time,PrEP & Care,Routine PrEP Refill & Monitoring,Mark Flores,1,300.00,0.05,285.00
+AT-10974,2026-12-23,Community Outreach,Partner Referral,Student Advocate,Outreach Drive,University Sexual Health Booth,Ana Reyes,40,50.00,0.10,1800.00
+AT-10975,2026-12-23,Sexual Health,Walk-In,First-Time,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10976,2026-12-24,Youth & Advocacy,Online Booking,First-Time,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,20,120.00,0.15,2040.00
+AT-10977,2026-12-24,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,25,120.00,0.05,2850.00
+AT-10978,2026-12-24,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Barangay Mobile Health Drive,Ana Reyes,30,75.00,0.00,2250.00
+AT-10979,2026-12-24,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,1,500.00,0.00,500.00
+AT-10980,2026-12-25,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,4,1200.00,0.00,4800.00
+AT-10981,2026-12-25,PrEP & Linkage,Partner Referral,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10982,2026-12-25,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,13,120.00,0.00,1560.00
+AT-10983,2026-12-26,Youth & Advocacy,In-Person,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,13,120.00,0.05,1482.00
+AT-10984,2026-12-26,Sexual Health,Online Booking,Returning,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,10,500.00,0.00,5000.00
+AT-10985,2026-12-26,Sexual Health,Partner Referral,Returning,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,4,400.00,0.00,1600.00
+AT-10986,2026-12-27,Youth & Advocacy,In-Person,Student Advocate,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,17,150.00,0.05,2422.50
+AT-10987,2026-12-27,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Peer Educator Training,Maria Cruz,13,250.00,0.15,2762.50
+AT-10988,2026-12-27,PrEP & Linkage,Walk-In,Student Advocate,PrEP & Care,ART Treatment Linkage Session,Mark Flores,3,1200.00,0.00,3600.00
+AT-10989,2026-12-27,Community Outreach,Partner Referral,Key Population,Outreach Drive,University Sexual Health Booth,Ana Reyes,28,50.00,0.00,1400.00
+AT-10990,2026-12-27,Community Outreach,Partner Referral,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,54,50.00,0.00,2700.00
+AT-10991,2026-12-28,Community Outreach,Mobile Outreach,Returning,Outreach Drive,Coastal Community Health Mission,Ana Reyes,33,100.00,0.00,3300.00
+AT-10992,2026-12-29,Community Outreach,Partner Referral,First-Time,Outreach Drive,University Sexual Health Booth,Ana Reyes,30,50.00,0.00,1500.00
+AT-10993,2026-12-29,PrEP & Linkage,Online Booking,Returning,PrEP & Care,PrEP Initiation Consultation,Mark Flores,2,850.00,0.10,1530.00
+AT-10994,2026-12-29,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,2,500.00,0.10,900.00
+AT-10995,2026-12-30,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,27,50.00,0.00,1350.00
+AT-10996,2026-12-30,Sexual Health,Walk-In,Student Advocate,HIV & STI Screening,Syphilis & STI Panel Test,RJ Santos,2,400.00,0.00,800.00
+AT-10997,2026-12-31,Sexual Health,Walk-In,Key Population,HIV & STI Screening,Confidential HIV Test & Counseling,RJ Santos,8,500.00,0.10,3600.00
+AT-10998,2026-12-31,Youth & Advocacy,Online Booking,Key Population,Educational Workshops,Youth Health & Stigma Seminar,Maria Cruz,14,120.00,0.15,1428.00
+AT-10999,2026-12-31,Youth & Advocacy,In-Person,First-Time,Educational Workshops,SOGIESC Equality Workshop,Maria Cruz,16,150.00,0.00,2400.00
+AT-11000,2026-12-31,Community Outreach,Mobile Outreach,Returning,Outreach Drive,University Sexual Health Booth,Ana Reyes,56,50.00,0.05,2660.00
